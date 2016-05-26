@@ -7,7 +7,7 @@ Whether to hire a professional company offering [lawn landscaping ](http://www.r
 
 This is perhaps the most confusing point since any [Virginia Beach lawn care](http://www.rdlawn.com/services.php) company can charge you anywhere in the range of $35 to $100 for weekly lawn maintenance services. That should not mean that professional lawn maintenance is outright costly. If your lawn is larger than average size then it is going to cost more to maintain professionally but at the same time you will need to invest double your time to do it yourself. Plus if you decide to do it yourself you will need to purchase or at least rent lawn care lawn landscaping equipment, fertilizers, pesticides and many more. If you consider the total cost of material and time invested in the task it is much better and cheaper to outsource the lawn maintenance to a professional. 
 
-**Time **
+**Time**
 
 The first question that pops into anyone’s mind is would you rather spend your weekend mowing your lawn or have some great time with your friends or family? Although average lawn needs at least an hour for basic things like watering, fertilizing, thatching, aerating etc. you would spend considerable time cleaning the equipment, purchasing supplies, bagging clippings etc. making it all the more essential to hire a [lawn service Virginia Beach](http://www.rdlawn.com/services.php). Besides to many people their personal time is more valuable than money so they are ready to hire professional help. 
 
