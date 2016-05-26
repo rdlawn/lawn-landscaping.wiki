@@ -3,7 +3,7 @@ Maintaining a healthy and green lawn takes a lot of efforts and tools, not to me
 
 Whether to hire a professional company offering [lawn landscaping ](http://www.rdlawn.com)servicing or not is an issue of debate however if you value your personal time over money you would certainly end up hiring a professional. Here are some of the important points that one should consider before hiring a professional law maintenance company. 
 
-**Affordability **
+**Affordability**
 
 This is perhaps the most confusing point since any [Virginia Beach lawn care](http://www.rdlawn.com/services.php) company can charge you anywhere in the range of $35 to $100 for weekly lawn maintenance services. That should not mean that professional lawn maintenance is outright costly. If your lawn is larger than average size then it is going to cost more to maintain professionally but at the same time you will need to invest double your time to do it yourself. Plus if you decide to do it yourself you will need to purchase or at least rent lawn care lawn landscaping equipment, fertilizers, pesticides and many more. If you consider the total cost of material and time invested in the task it is much better and cheaper to outsource the lawn maintenance to a professional. 
 
